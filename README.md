@@ -1,4 +1,4 @@
-# Ejemplos de ondas in c++ y Raylib
+# Ejemplos de ondas en c++ y Raylib
 Este repositorio es un intento de similación de ondas a partir de la ecuación de onda, a continuación hay un intento de explicación del método utilizado para esto desde una perspectiva amateur y poco profesional del tema, después de todo es un proyecto recreativo.
 ## Modelo matemático
 El modelo consiste en tomar la ecuación
