@@ -9,9 +9,11 @@ y tomar la imagen de $u$ como una matriz $A_{ij}(t)$ con $A_{ij}(t) = u(X_i, Y_j
 <!--\frac{A_{ij}(t+\Delta t) - 2A_{ij}(t) + A_{ij}(t - \Delta t)}{\Delta t^2} = c^2\left[\frac{}{}\right]-->
 Usando el método de diferencias finitas en la ecuación de ondas hacemos las siguientes aproximaciones finitas
 
-$$\frac{\partial^2u(x,y,t)}{\partial t^2} \to \frac{A_{i,j}(t+\Delta t) - 2A_{i,j}(t) + A_{i,j}(t - \Delta t)}{\Delta t^2}\\
-    \frac{\partial^2u(x,y, t)}{\partial x^2} \to \frac{A_{i+1,j}(t) - 2A_{i,j}(t) + A_{i-1,j}(t)}{\Delta x^2}\\
-    \frac{\partial^2u(x,y, t)}{\partial y^2} \to \frac{A_{i,j+1}(t) - 2A_{i,j}(t) + A_{i,j-1}(t)}{\Delta y^2}$$
+$$\frac{\partial^2u(x,y,t)}{\partial t^2} \to \frac{A_{i,j}(t+\Delta t) - 2A_{i,j}(t) + A_{i,j}(t - \Delta t)}{\Delta t^2}$$
+
+$$\frac{\partial^2u(x,y, t)}{\partial x^2} \to \frac{A_{i+1,j}(t) - 2A_{i,j}(t) + A_{i-1,j}(t)}{\Delta x^2}$$
+
+$$\frac{\partial^2u(x,y, t)}{\partial y^2} \to \frac{A_{i,j+1}(t) - 2A_{i,j}(t) + A_{i,j-1}(t)}{\Delta y^2}$$
 
 Para simplificar usaremos la siguiente notación
 
