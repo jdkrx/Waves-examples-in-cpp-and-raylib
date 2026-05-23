@@ -42,7 +42,7 @@ double a0 (double x, double y) { // esta funcion genera un pulso esférico que s
 }
 
 double getSponge(int i, int j, int resX, int resY, int thickness) { 
-    // funcion "esponja", su objetivo es absorver la energia del sistema en los bordes
+    // funcion "esponja", su objetivo es absorber la energia del sistema en los bordes
     // está configurada para que solo absorba despues de atravesar la rendija
     
 
